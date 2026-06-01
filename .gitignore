@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+npm-debug.log*
+# package-lock.json is committed on purpose for a reproducible install.
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
