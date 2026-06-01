@@ -65,7 +65,7 @@ Both default to the same demo question if you do not pass one.
 
 ## Example output
 
-Illustrative run (values change as new data arrives):
+Captured run (the model's wording varies; data values change as new data arrives):
 
 ```
 > python agent.py "What is the current US federal funds rate?"
@@ -74,7 +74,8 @@ Connected to the Sugra MCP. 6 tools available.
 [tool] fetch_data {"query": "US federal funds rate", "params": {"series_id": "FEDFUNDS"}}
 
 The current US federal funds rate is 3.64 percent (Federal Funds Effective Rate),
-as of April 2026. Source: Sugra Economics.
+based on the latest monthly reading for April 2026. It has held at 3.64 percent
+since January 2026, easing from 3.72 percent in December 2025. Source: Sugra Economics.
 ```
 
 ## How it works
